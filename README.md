@@ -1,42 +1,26 @@
-# Youssef Adel
+<h1 align="center">Hi 👋, I'm Youssef Adel</h1>
+<h3 align="center">A passionate frontend developer from Egypt</h3>
 
-Frontend developer based in Egypt. I build responsive web interfaces with React, Tailwind CSS, and modern JavaScript, and I ship landing pages and small apps to Vercel and GitHub Pages.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=darksnake288-pixel&label=Profile%20views&color=0e75b6&style=flat" alt="darksnake288-pixel" /> </p>
 
-## Focus
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=darksnake288-pixel" alt="darksnake288-pixel" /></a> </p>
 
-- React (Vite) landing pages and UI kits
-- HTML, CSS, and JavaScript fundamentals
-- Tailwind CSS layouts and component styling
+<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-## Featured work
+- 💬 Ask me about **React, Nextjs Developer**
 
-| Project | Description | Live |
-| --- | --- | --- |
-| [Agency AI](https://github.com/darksnake288-pixel/Agency-ai) | Agency marketing site | [Demo](https://agency-ai-one-gold.vercel.app) |
-| [Real Estate](https://github.com/darksnake288-pixel/Real-estate-Project) | Property landing page | [Demo](https://real-estate-project-seven-kappa.vercel.app) |
-| [Spaces](https://github.com/darksnake288-pixel/Spaces) | Space-themed site with video hero | [Demo](https://spaces-taupe.vercel.app) |
-| [Weather App](https://github.com/darksnake288-pixel/Weather-APP) | City weather client | [Demo](https://weather-app-t1m2.vercel.app) |
-| [Fitness](https://github.com/darksnake288-pixel/Fitness-project) | Fitness landing page with dark mode | [Demo](https://fitness-project-brown.vercel.app) |
-| [AI Project](https://github.com/darksnake288-pixel/Ai-Project) | AI product landing page | [Demo](https://ai-project-coral-delta.vercel.app) |
-| [The Coding Journey](https://github.com/darksnake288-pixel/The-Coding-Journey) | Education landing page | [Demo](https://the-coding-journey-lovat.vercel.app) |
+- 📫 How to reach me **youssef.adel.code5@gmail.com**
 
-## Tech
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://instagram.com/darksnake821" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="darksnake821" height="30" width="40" /></a>
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
 
-## Contact
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=darksnake288-pixel&show_icons=true&locale=en&layout=compact" alt="darksnake288-pixel" /></p>
 
-[GitHub](https://github.com/darksnake288-pixel) · [LinkedIn](https://www.linkedin.com/in/youssef-adel-4133323ba/) · [Email](mailto:darksnake288@gmail.com) · [Instagram](https://instagram.com/darksnake821)
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=darksnake288-pixel&show_icons=true&locale=en" alt="darksnake288-pixel" /></p>
 
-## GitHub stats
-
-![Stats](https://github-readme-stats.shion.dev/api?username=darksnake288-pixel&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top langs](https://github-readme-stats.shion.dev/api/top-langs/?username=darksnake288-pixel&theme=transparent&hide_border=true&layout=compact&include_all_commits=true&count_private=true)
-
-![Streak](https://streak-stats.demolab.com/?user=darksnake288-pixel&theme=transparent&hide_border=true)
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=darksnake288-pixel&" alt="darksnake288-pixel" /></p>
