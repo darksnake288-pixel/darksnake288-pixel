@@ -1,5 +1,17 @@
 <h1 align="center">Hi 👋, I'm Youssef Adel</h1>
-<h3 align="center">A passionate frontend developer from Egypt</h3>
+<h3 align="center">I build fast, scalable, and pixel-perfect web applications using React and Next.js.
+
+As a Frontend Developer with a strong eye for UI/UX, I bridge the gap between design and engineering. I specialize in turning complex ideas and Figma designs into clean, responsive, and high-performing user interfaces that users actually enjoy interacting with.
+
+What I focus on:
+
+    Modern Frontend Architecture: React, Next.js (App Router, SSR/SSG), TypeScript, and Tailwind CSS.
+
+    Performance & SEO: Optimizing Core Web Vitals, accessibility, and seamless state management.
+
+    AI-Enhanced Workflows: Leveraging modern AI tools to ship cleaner code faster without compromising quality.
+
+Always open to discussing freelance projects, SaaS collaborations, or exciting frontend opportunities. Let's connect!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=darksnake288-pixel&label=Profile%20views&color=0e75b6&style=flat" alt="darksnake288-pixel" /> </p>
 
